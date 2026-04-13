@@ -1,0 +1,45 @@
+<div class="centerBox">
+  <h4>{{mode}}</h4>
+
+  <div class="detailsCard">
+    <label class="errorMessage">{{message}}</label>
+
+    <div class="field">
+      <div class="fieldLabel">Username</div>
+      <div class="fieldValue">{{name}}</div>
+    </div>
+
+    <div class="field">
+      <div class="fieldLabel">Phone number</div>
+      <div class="fieldValue">{{phone}}</div>
+    </div>
+
+    <div class="field">
+      <div class="fieldLabel">Email</div>
+      <div class="fieldValue">{{email}}</div>
+    </div>
+
+    <div class="field">
+      <div class="fieldLabel">Role</div>
+      <div class="fieldValue">{{role}}</div>
+    </div>
+
+    <div class="field">
+      <div class="fieldLabel">Updated At</div>
+      <div class="fieldValue">{{updatedAt}}</div>
+    </div>
+
+    <div class="field">
+      <div class="fieldLabel">Created At</div>
+      <div class="fieldValue">{{createdAt}}</div>
+    </div>
+  </div>
+
+  <div class="detailActions">
+    <a class="btnLink" href="/users/index">Back</a>
+
+    {{#if isOwner}}
+    <a class="btnLink" href="/users/update/{{this.id}}">Edit</a>
+    {{/if}}
+  </div>
+</div>

@@ -1,0 +1,63 @@
+<!doctype html>
+
+<html lang="en">
+
+<head>
+  <meta charset="utf-8">
+  <link rel="stylesheet" type="text/css" href="/css/style.css">
+   <script src="/js/lib.js"></script>
+   <link rel="icon" type="image/png" href="/favicon.jpg">
+
+  <title>Novia Sensors</title>
+  <meta name="description" content="Novia Sensors">
+  <meta name="author" content="Novia">
+
+</head>
+
+<body>
+
+  <header class="panel">
+    <h1>Sensor management </h1>
+  </header>
+
+  <main>
+
+    <div class="leftMenu panel">
+      
+      <ul class="navigation">
+        <li><a href="/home">Home</a></li>
+        
+        
+        {{#if isLogined}}
+        <li><a href="/sensors/index">Sensors</a></li>
+        <li><a href="/users/index">Users</a></li>
+        {{/if}}
+ 
+        <li><a href="/infos/help">Help</a></li>
+        {{#if isLogined}}
+        <li><a href="/auths/logout">Logout ({{username}})</a></li>
+        {{else}}
+        <li><a href="/auths/login">Login</a></li>
+        <li><a href="/auths/signup">Signup</a></li>
+        {{/if}}
+        
+      </ul>
+
+    </div>
+
+    <div class="content panel">
+      {{{ body }}}
+    </div>
+
+    <div class="rightMenu panel">
+      <h4>{{helpTitle}}</h4>
+      <p>{{helpText}}</p>
+    </div>
+
+  </main>
+
+  <footer class="panel">© 2025 Sensor Management</footer>
+
+</body>
+
+</html>

@@ -1,0 +1,52 @@
+<div class="centerBox">
+  <h4>{{mode}}</h4>
+
+  <div class="detailsCard">
+    <div class="field">
+      <div class="fieldLabel">Title</div>
+      <div class="fieldValue">{{title}}</div>
+    </div>
+
+    <div class="field">
+      <div class="fieldLabel">Description</div>
+      <div class="fieldValue">{{description}}</div>
+    </div>
+
+    <div class="field">
+      <div class="fieldLabel">Manufacturer</div>
+      <div class="fieldValue">{{manufacturer}}</div>
+    </div>
+
+    <div class="field">
+      <div class="fieldLabel">Value</div>
+      <div class="fieldValue">{{value}}</div>
+    </div>
+
+    <div class="field">
+      <div class="fieldLabel">Type</div>
+      <div class="fieldValue">{{type}}</div>
+    </div>
+
+    <div class="field">
+      <div class="fieldLabel">Location</div>
+      <div class="fieldValue">{{location}}</div>
+    </div>
+
+    <div class="field">
+      <div class="fieldLabel">Price</div>
+      <div class="fieldValue">{{price}}</div>
+    </div>
+
+    <div class="field">
+      <div class="fieldLabel">Author</div>
+      <div class="fieldValue">{{author}}</div>
+    </div>
+  </div>
+
+  <div class="detailActions">
+    <a class="btnLink" href="/sensors/index">Back</a>
+    {{#if isOwner}}
+    <a class="btnLink" href="/sensors/update/{{id}}">Edit</a>
+    {{/if}}
+  </div>
+</div>

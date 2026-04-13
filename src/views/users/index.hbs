@@ -1,0 +1,27 @@
+<div class="page viewContainer">
+    <h4>Users</h4>
+
+    <table>
+        <thead>
+            <tr>
+                <th>Name</th>
+                <th>Role</th>
+                <th>Action</th>
+            </tr>
+        </thead>
+        <tbody>
+            {{#each users}}
+            <tr>
+                <td>{{this.username}}</td>
+                <td>{{this.role}}</td>
+                <td class="actions">
+                    <a class="btnLink" href="/users/view/{{this.id}}">View</a>
+                    {{#if isEditable}}
+                    <a class="btnLink" href="/users/update/{{this.id}}">Edit</a>
+                    {{/if}}
+                </td>
+            </tr>
+            {{/each}}
+        </tbody>
+    </table>
+</div>

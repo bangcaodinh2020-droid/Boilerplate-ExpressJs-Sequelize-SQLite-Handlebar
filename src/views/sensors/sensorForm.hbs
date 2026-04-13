@@ -1,0 +1,61 @@
+<div class="centerBox">
+
+  <h4>{{mode}}</h4>
+
+  <form class="form editForm" method="POST" action="">
+
+    <label class="message">(*) field is required</label>
+    <label class="errorMessage">{{message}}</label>
+
+    <input type="hidden" id="id" name="id" value="{{id}}" />
+
+    <div class="row">
+      <label for="title">Title (*)</label>
+      <input type="text" id="title" name="title" value="{{title}}" />
+    </div>
+
+    <div class="row">
+      <label for="description">Description</label>
+      <input type="text" id="description" name="description" value="{{description}}" />
+    </div>
+
+    <div class="row">
+      <label for="manufacturer">Manufacturer</label>
+      <input type="text" id="manufacturer" name="manufacturer" value="{{manufacturer}}" />
+    </div>
+
+    <div class="row">
+      <label for="value">Value</label>
+      <input type="number" id="value" name="value" value="{{value}}" step="any"/>
+    </div>
+
+    <div class="row">
+      <label for="type">Type(*)</label>
+      <select id="type" name="type" required>
+        <option value="" disabled {{#unless type}}selected{{/unless}}>Select type</option>
+        <option value="humidity" {{#if_eq type "humidity"}}selected{{/if_eq}}>Humidity</option>
+        <option value="temperature"{{#if_eq type "temperature"}}selected{{/if_eq}}>Temperature</option>
+        <option value="pressure"{{#if_eq type "pressure"}}selected{{/if_eq}}>Pressure</option>
+        <option value="motion"{{#if_eq type "motion"}}selected{{/if_eq}}>Motion</option>
+        <option value="light"{{#if_eq type "light"}}selected{{/if_eq}}>Light</option>
+        <option value="sound"{{#if_eq type "sound"}}selected{{/if_eq}}>Sound</option>
+      </select>
+    </div>
+
+    <div class="row">
+      <label for="location">Location (*)</label>
+      <input type="text" id="location" name="location" value="{{location}}" />
+    </div>
+
+    <div class="row">
+      <label for="price">Price</label>
+      <input type="number" id="price" name="price" value="{{price}}" step="any"/>
+    </div>
+
+    <div class="formActions">
+      <a class="btnLink" href="/sensors/index">Back</a>
+      <input type="submit" value="Save" />
+    </div>
+
+  </form>
+</div>

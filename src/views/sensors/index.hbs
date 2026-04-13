@@ -1,0 +1,45 @@
+<div class="page viewContainer">
+    <h4>Sensors</h4>
+    <a class="btnLink" href="/sensors/create">Create New Sensor</a></li>
+    <table>
+        
+        <thead>
+            <tr>
+                <th>Name</th>
+                <th>Type</th>
+                <th>Location</th>
+                <th>Value</th>
+                <th>Owner</th>
+                <th>Action</th>
+            </tr>
+        </thead>
+        <tbody>
+            {{#each sensors}}
+            <tr>
+                <td>{{this.title}}</td>
+                <td>{{this.type}}</td>
+                <td>{{this.location}}</td>
+                <td>{{this.value}}</td>
+                <td>{{this.author}}</td>
+                <td class="actions">
+                    <a class="btnLink" href="/sensors/view/{{this.id}}">view</a>
+                    {{#if isOwner}}
+                    <a class="btnLink remove" href="/sensors/remove/{{this.id}}">delete</a>
+                    {{/if}}
+                    {{#if isEditable}}
+                    <a class="btnLink" href="/sensors/update/{{this.id}}">edit</a>
+                    {{/if}}
+                </td>
+            </tr>
+            {{/each}}
+        </tbody>
+    </table>
+
+    <div id="pagination" class="pager">
+        <a id="prevBtn" class="btnLink" href="">Previous</a>
+        <span class="sep">|</span>
+        <span id="currentValue">{{page}}</span>
+        <span class="sep">|</span>
+        <a id="nextBtn" class="btnLink" href="">Next</a>
+    </div>
+</div>

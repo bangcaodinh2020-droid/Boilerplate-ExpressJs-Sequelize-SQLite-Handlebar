@@ -1,0 +1,32 @@
+<div class="centerBox">
+
+  <h4>{{mode}}</h4>
+
+  <form class="form editForm" method="POST" action="">
+
+    <label class="errorMessage">{{message}}</label>
+
+    <input type="hidden" id="id" name="id" value="{{id}}" />
+
+    <div class="row">
+      <label for="username">Username</label>
+      <input type="text" id="username" name="username" value="{{name}}" />
+    </div>
+
+    <div class="row">
+      <label for="phone">Phone number</label>
+      <input type="text" id="phone" name="phone" value="{{phone}}" />
+    </div>
+
+    <div class="row">
+      <label for="email">Email</label>
+      <input type="text" id="email" name="email" value="{{email}}" />
+    </div>
+
+    <div class="formActions">
+      <a class="btnLink" href="/users/index">Back</a>
+      <input type="submit" value="Save" />
+    </div>
+
+  </form>
+</div>
